@@ -7,13 +7,13 @@
 #### CDN
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/secure-code-generator@1.0.0/dist/secure-code-generator.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/secure-code-generator@1.0.2/dist/secure-code-generator.min.js"></script>
 ```
 
 or
 
 ```html
-<script src="https://unpkg.com/secure-code-generator@1.0.0/dist/secure-code-generator.min.js"></script>
+<script src="https://unpkg.com/secure-code-generator@1.0.2/dist/secure-code-generator.min.js"></script>
 ```
 
 #### Import
@@ -73,7 +73,7 @@ Whether to include at least one character from each class (lowercase, uppercase,
 #### CDN
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/secure-code-generator@1.0.0/dist/secure-code-generator.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/secure-code-generator@1.0.2/dist/secure-code-generator.min.js"></script>
 
 ...
 
@@ -86,7 +86,7 @@ Whether to include at least one character from each class (lowercase, uppercase,
 or
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/secure-code-generator@1.0.0/dist/secure-code-generator.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/secure-code-generator@1.0.2/dist/secure-code-generator.min.js"></script>
 
 ...
 

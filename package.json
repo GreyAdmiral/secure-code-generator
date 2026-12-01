@@ -1,7 +1,7 @@
 {
    "name": "secure-code-generator",
    "description": "Secure password, PIN, token and random captcha string generator with cryptographically strong randomness.",
-   "version": "1.0.0",
+   "version": "1.0.2",
    "homepage": "https://github.com/GreyAdmiral/secure-code-generator",
    "repository": "git://github.com/GreyAdmiral/secure-code-generator.git",
    "author": "Binarion (https://greyadmiral.github.io/)",
