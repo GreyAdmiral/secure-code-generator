@@ -1,5 +1,3 @@
-'use strict';
-
 //@ts-check
 
 /**
@@ -264,4 +262,4 @@ class SecureCodeGenerator {
    }
 }
 
-module.exports = SecureCodeGenerator;
+export { SecureCodeGenerator as default };

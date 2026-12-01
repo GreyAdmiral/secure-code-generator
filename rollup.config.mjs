@@ -7,11 +7,11 @@ export default [
       input: 'src/main.js',
       output: [
          {
-            file: 'dist/secure-code-generator.js',
+            file: 'dist/index.js',
             format: 'es',
          },
          {
-            file: 'dist/index.js',
+            file: 'dist/secure-code-generator.cjs.js',
             format: 'cjs',
          },
       ],

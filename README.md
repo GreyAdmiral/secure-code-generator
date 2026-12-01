@@ -7,13 +7,13 @@
 #### CDN
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/secure-code-generator@1.1.4/dist/secure-code-generator.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/secure-code-generator@1.2.5/dist/secure-code-generator.min.js"></script>
 ```
 
 or
 
 ```html
-<script src="https://unpkg.com/secure-code-generator@1.1.4/dist/secure-code-generator.min.js"></script>
+<script src="https://unpkg.com/secure-code-generator@1.2.5/dist/secure-code-generator.min.js"></script>
 ```
 
 #### Import
@@ -27,13 +27,13 @@ npm i secure-code-generator
 Perform the import
 
 ```javascript
-const SecureCodeGenerator = require('secure-code-generator');
+import SecureCodeGenerator from 'secure-code-generator';
 ```
 
 or
 
 ```javascript
-import SecureCodeGenerator from 'secure-code-generator';
+const SecureCodeGenerator = require('secure-code-generator/dist/secure-code-generator.cjs.js');
 ```
 
 ## Options
@@ -66,7 +66,7 @@ Whether to include at least one character from each class (lowercase, uppercase,
 #### CDN
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/secure-code-generator@1.1.4/dist/secure-code-generator.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/secure-code-generator@1.2.5/dist/secure-code-generator.min.js"></script>
 
 ...
 
@@ -79,7 +79,7 @@ Whether to include at least one character from each class (lowercase, uppercase,
 or
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/secure-code-generator@1.1.4/dist/secure-code-generator.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/secure-code-generator@1.2.5/dist/secure-code-generator.min.js"></script>
 
 ...
 
@@ -92,7 +92,7 @@ or
 #### Import
 
 ```javascript
-const SecureCodeGenerator = require('secure-code-generator');
+import SecureCodeGenerator from 'secure-code-generator';
 
 const generator = new SecureCodeGenerator();
 const password = generator.generatePassword();
