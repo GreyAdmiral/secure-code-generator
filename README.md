@@ -7,13 +7,13 @@
 #### CDN
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/secure-code-generator@1.0.4/dist/secure-code-generator.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/secure-code-generator@1.1.4/dist/secure-code-generator.min.js"></script>
 ```
 
 or
 
 ```html
-<script src="https://unpkg.com/secure-code-generator@1.0.4/dist/secure-code-generator.min.js"></script>
+<script src="https://unpkg.com/secure-code-generator@1.1.4/dist/secure-code-generator.min.js"></script>
 ```
 
 #### Import
@@ -39,13 +39,6 @@ import SecureCodeGenerator from 'secure-code-generator';
 ## Options
 
 Type: `object`
-
-### length
-
-Type: `number`<br>
-Default: `12`
-
-The length of the generated password
 
 ### symbols
 
@@ -73,7 +66,7 @@ Whether to include at least one character from each class (lowercase, uppercase,
 #### CDN
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/secure-code-generator@1.0.4/dist/secure-code-generator.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/secure-code-generator@1.1.4/dist/secure-code-generator.min.js"></script>
 
 ...
 
@@ -86,12 +79,12 @@ Whether to include at least one character from each class (lowercase, uppercase,
 or
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/secure-code-generator@1.0.4/dist/secure-code-generator.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/secure-code-generator@1.1.4/dist/secure-code-generator.min.js"></script>
 
 ...
 
 <script>
-   var generator = new SecureCodeGenerator({ length: 16, symbols: '!@#$%' });
+   var generator = new SecureCodeGenerator({ symbols: '!@#$%' });
    var password = generator.generatePassword();
 </script>
 ```
@@ -110,7 +103,7 @@ or
 ```javascript
 import SecureCodeGenerator from 'secure-code-generator';
 
-const generator = new SecureCodeGenerator({ length: 16 });
+const generator = new SecureCodeGenerator({ unique: false });
 const password = generator.generatePassword();
 ```
 
@@ -120,7 +113,7 @@ const password = generator.generatePassword();
 
 Generates a secure password.
 
-- **length** `number` — password length (defaults to constructor value)
+- **length** `number` — password length (defaults `12`)
 - **Returns:** `string`
 
 ### generateMany([count], [length])
@@ -128,7 +121,7 @@ Generates a secure password.
 Generates an array of unique passwords.
 
 - **count** `number` — how many passwords (default: `5`)
-- **length** `number` — password length (default: constructor value)
+- **length** `number` — password length (default: `12`)
 - **Returns:** `Array<string>`
 
 ### generatePin([length])

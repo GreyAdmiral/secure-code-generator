@@ -10,7 +10,6 @@ class SecureCodeGenerator {
    #digits;
    #classes;
    #pool;
-   #length;
    #unique;
    #requireEachClass;
 
@@ -20,13 +19,12 @@ class SecureCodeGenerator {
 
    /**
     * @param {Object} options
-    * @param {number} [options.length]
     * @param {string} [options.symbols]
     * @param {boolean} [options.unique=true]
     * @param {boolean} [options.requireEachClass=true]
     */
    constructor(options = {}) {
-      const { length = 12, symbols = SecureCodeGenerator.DEFAULT_SYMBOLS, unique = true, requireEachClass = true } = options;
+      const { symbols = SecureCodeGenerator.DEFAULT_SYMBOLS, unique = true, requireEachClass = true } = options;
 
       const raw = {
          lower: SecureCodeGenerator.#range(97, 122),
@@ -42,16 +40,9 @@ class SecureCodeGenerator {
       }
 
       this.#pool = this.#classes.flatMap(([, chars]) => chars);
-      this.#length = length;
       this.#unique = unique;
       this.#requireEachClass = requireEachClass;
       this.#digits = raw.digits;
-
-      this.#validate(length);
-   }
-
-   get length() {
-      return this.#length;
    }
 
    get poolSize() {
@@ -64,10 +55,10 @@ class SecureCodeGenerator {
 
    /**
     * @description Password generation
-    * @param {number} [length]
+    * @param {number} [length=12]
     * @returns {string}
     */
-   generatePassword(length = this.#length) {
+   generatePassword(length = 12) {
       this.#validate(length);
 
       const chars = [];
@@ -100,10 +91,10 @@ class SecureCodeGenerator {
    /**
     * @description Generating an array with passwords
     * @param {number} [count=5]
-    * @param {number} [length]
+    * @param {number} [length=12]
     * @returns {Array<string>}
     */
-   generateMany(count = 5, length = this.#length) {
+   generateMany(count = 5, length = 12) {
       const maxPossible = BigInt(this.poolSize) ** BigInt(length);
       const countBig = BigInt(count);
 
@@ -126,6 +117,8 @@ class SecureCodeGenerator {
     * @returns {string}
     */
    generatePin(length = 4) {
+      this.#validate(length);
+
       if (!Number.isInteger(length) || length < 3 || length > 12) {
          throw new RangeError('PIN length: 3 to 12');
       }
@@ -150,6 +143,8 @@ class SecureCodeGenerator {
     * @returns {string}
     */
    generateCaptcha(length = 6, options = {}) {
+      this.#validate(length);
+
       const { includeDigits = true, excludeAmbiguous = true } = options;
       const ambiguous = new Set(SecureCodeGenerator.AMBIGUOUS);
 
