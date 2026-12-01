@@ -7,13 +7,13 @@
 #### CDN
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/secure-code-generator@1.0.3/dist/secure-code-generator.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/secure-code-generator@1.0.4/dist/secure-code-generator.min.js"></script>
 ```
 
 or
 
 ```html
-<script src="https://unpkg.com/secure-code-generator@1.0.3/dist/secure-code-generator.min.js"></script>
+<script src="https://unpkg.com/secure-code-generator@1.0.4/dist/secure-code-generator.min.js"></script>
 ```
 
 #### Import
@@ -73,7 +73,7 @@ Whether to include at least one character from each class (lowercase, uppercase,
 #### CDN
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/secure-code-generator@1.0.3/dist/secure-code-generator.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/secure-code-generator@1.0.4/dist/secure-code-generator.min.js"></script>
 
 ...
 
@@ -86,7 +86,7 @@ Whether to include at least one character from each class (lowercase, uppercase,
 or
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/secure-code-generator@1.0.3/dist/secure-code-generator.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/secure-code-generator@1.0.4/dist/secure-code-generator.min.js"></script>
 
 ...
 
@@ -144,11 +144,11 @@ Generates a captcha string.
 
 - **length** `number` — captcha length (default: `6`)
 - **options** `object`
-  - **includeDigits** `boolean` — include digits (default: `true`)
-  - **excludeAmbiguous** `boolean` — exclude visually similar characters (`O0Il1S5`) (default: `true`)
+   - **includeDigits** `boolean` — include digits (default: `true`)
+   - **excludeAmbiguous** `boolean` — exclude visually similar characters (`O0Il1S5`) (default: `true`)
 - **Returns:** `string`
 
-### generateToken([bytes]) *(static)*
+### generateToken([bytes]) _(static)_
 
 Generates a cryptographically secure hex token.
 

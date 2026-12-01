@@ -33,7 +33,7 @@ export default [
                [
                   '@babel/env',
                   {
-                     targets: { browsers: ['> 0.25%, not dead'] },
+                     targets: '> 0.25%, not dead',
                      useBuiltIns: 'usage',
                      corejs: 3,
                      modules: false,
